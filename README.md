@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-My name is Felipe, I am from Chile and I'm Geographer with a background in Natural resources and Urban Studies.
+My name is Felipe, and I'm Geographer with a background in Natural resources and Urban Studies.
 
 * Currently I work as Lecturer at the Technische Universität Berlin, in the course: Geographic Information Systems and Landscape Analysis of the 
 Master programm **Integrated Natural Resource Management**.
@@ -18,4 +18,4 @@ Master programm **Integrated Natural Resource Management**.
 
 ## Contact
 
-Find my resume in [Linkedin](https://www.linkedin.com/in/felipe-vergara-50914a60/)
+Find my resume in [Linkedin] (https://www.linkedin.com/in/felipe-vergara-toro-50914a60/)
